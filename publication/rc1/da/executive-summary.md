@@ -34,6 +34,10 @@ I Danmark bør forsøg bygge på eksisterende muligheder for deltid, fastholdels
 
 Foundation 0.2 er et arkitekturudkast; ingen produktionsgaranti. Uafhængig kritik, registrerede sammenligninger, etik og effektmåling er nødvendige.
 
+## Dansk pilotoplæg
+
+[DK-PILOT-01: Deltagelse på egne præmisser](https://froekjaer.github.io/collaborative-intelligence/da/pilot/) foreslår syntetiske sikkerheds- og tilgængelighedstests først, derefter en særskilt godkendt gennemførlighedsafprøvning og uafhængig sammenligning med eksisterende dansk støtte. Ingen igangsættelse er godkendt.
+
 # Kilder og videre læsning
 
 - [Platform baseline](https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/README.md)

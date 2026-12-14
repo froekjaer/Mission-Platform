@@ -27,7 +27,7 @@ En arbejdsgang må ikke automatisk tolke output eller tidsstempler som arbejdsev
 
 Den danske tilgang skal bygge på den enkeltes selvbestemmelse, ansvarlige arbejdspladser, tillidsfuldt samarbejde og stærke faglige kompetencer. Danmark har forskellige arbejdspladser, kommuner, arbejdsmarkedets parter, uddannelsesinstitutioner og civilsamfund. Deres forskellige interesser skal inddrages; tillid og konsensus må ikke antages. Mennesker med egne erfaringer med fysisk eller psykisk funktionsnedsættelse skal have reel medbestemmelse, også når det udfordrer organisatoriske ønsker.
 
-VIVE's undersøgelse *Handicap og beskæftigelse 2025* angiver, at 57 procent af personer med handicap var i beskæftigelse i 2025, mod 85 procent blandt personer uden handicap. Det er en beskrivende forskel, ikke en effekt af AI; grupperne er forskellige, og tallene viser ikke, hvor mange der ønsker eller kan arbejde på fuld tid.
+VIVE's undersøgelse *Handicap og beskæftigelse 2025* angiver, at 57 procent af de 16–64-årige med handicap var i beskæftigelse i 2025, mod 85 procent blandt de 16–64-årige uden handicap. Det er en beskrivende forskel, ikke en effekt af AI; grupperne er forskellige, og tallene viser ikke, hvor mange der ønsker eller kan arbejde på fuld tid.
 
 **Midlertidige og varige udfordringer skal adskilles.** Ved midlertidig sygdom kan målet være at bevare relationen til arbejdspladsen eller vende gradvist tilbage, hvor det er relevant. Ved en varig begrænsning kan en stabil, mindre eller anderledes rolle være personens foretrukne mål; fuldtid er ikke en norm for succes. Psykiske, fysiske, sensoriske og kognitive barrierer kan optræde sammen og variere fra dag til dag.
 
@@ -66,6 +66,10 @@ Et dansk forskningsforløb kan med frivilligt aftalt deltagelse afprøve en tilg
 RC1 er vejledning til forsknings- og designarbejde. Ingen kanonisk ændring, operationel godkendelse eller valideret inklusionseffekt følger af læseudgaven.
 
 
+## Dansk pilotoplæg: DK-PILOT-01
+
+[Læs det fælles danske pilotoplæg](https://froekjaer.github.io/collaborative-intelligence/da/pilot/). Mission Platform kan under særskilt mandat afprøve syntetiske scenarier med pauser, overdragelse, rettelse af AI-fejl, tilbagekaldelse, afgrænset adgang og uafhængig udfaldskontrol. Ingen menneskeforsøg, rå persondata, drift eller personalevurdering er godkendt af oplægget.
+
 # Kilder og videre læsning
 
 - [Platform baseline](https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/README.md)
@@ -82,3 +86,10 @@ RC1 er vejledning til forsknings- og designarbejde. Ingen kanonisk ændring, ope
 - [Borger.dk: Sygedagpenge, hvis du er lønmodtager](https://www.borger.dk/arbejde-dagpenge-ferie/Dagpenge-kontanthjaelp-og-sygedagpenge/sygedagpenge/sygedagpenge-hvis-du-er-loenmodtager)
 - [STAR: Handicapkompenserende ordninger](https://star.dk/da/indsatser/handicapomraadet/handicapkompenserende-ordninger)
 - [Børne- og Undervisningsministeriet: Introduktion til AMU og individuel kompetencevurdering](https://uvm.dk/uddannelse-til-voksne/arbejdsmarkedsuddannelser/hvad-og-hvor/introduktion-til-amu/)
+
+- [VIVE: Handicap og beskæftigelse 2025, rapport tabel 3.1](https://www.vive.dk/media/pure/qz552dnz/32142939#page=36)
+- [Christensen m.fl. 2019: dansk randomiseret IPS-studie](https://doi.org/10.1001/jamapsychiatry.2019.2291)
+- [Rettelse til IPS-studiet, 2019](https://doi.org/10.1001/jamapsychiatry.2019.3294)
+- [STAR: IPS-metoden](https://www.star.dk/indsatser/ips/ips-metoden)
+- [Arbejdstilsynet: balance i arbejdsmængde og tid](https://at.dk/faa-viden/forebyg-stress/naar-du-har-travlt-paa-arbejde/)
+- [Datatilsynet: forhold dig til AI-værktøjer](https://www.datatilsynet.dk/regler-og-vejledning/behandlingssikkerhed/ugens-sikkerhedstip/2024/mar/forhold-dig-til-ai-vaerktoejer)

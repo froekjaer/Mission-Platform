@@ -4,6 +4,8 @@
 >
 > **[Dansk V2-udgave](https://froekjaer.github.io/Mission-Platform/da/)** · [Dansk resumé](publication/rc1/da/executive-summary.md) · [Dansk bog](publication/rc1/da/book.md) · [Dansk PowerPoint](publication/rc1/da/presentation.pptx)
 >
+> [Dansk pilotoplæg: DK-PILOT-01](https://froekjaer.github.io/collaborative-intelligence/da/pilot/) · forskningskandidat, ikke igangsat.
+>
 > Dansk kontekst: deltagelse, læring og udfoldelse på egne præmisser, også ved midlertidige eller varige fysiske eller psykiske begrænsninger.
 >
 > [V2 website](https://froekjaer.github.io/Mission-Platform/) · [Executive summary](publication/rc1/executive-summary.md) · [Book](publication/rc1/book.md) · [PowerPoint](publication/rc1/presentation.pptx)

@@ -27,11 +27,11 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: froekjaer/-Publication-Pipeline
-          ref: 898e2c095269ddbd21fb57d50be4f1eaf9f3e5ca
+          ref: 67ba42be539e5919a7c07c50d872fff2473b90a1
           path: .publication-pipeline
       - name: Build public RC1 reading edition
         run: |
-          python .publication-pipeline/programme-hub/build.py --project . --output dist/site --source-commit "$GITHUB_SHA" --pipeline-commit 898e2c095269ddbd21fb57d50be4f1eaf9f3e5ca
+          python .publication-pipeline/programme-hub/build.py --project . --output dist/site --source-commit "$GITHUB_SHA" --pipeline-commit 67ba42be539e5919a7c07c50d872fff2473b90a1
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/site
