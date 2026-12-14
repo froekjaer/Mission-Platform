@@ -1,10 +1,10 @@
 {
-  "title": "Mission Platform",
+  "title": "Mission Platform V2",
   "role": "03 / Implementation and test environment",
-  "status": "Foundation 0.2 draft / V2 RC1 research direction",
+  "status": "V2 RC1 — research candidate",
   "color": "#107E72",
   "accent": "#58E0CC",
-  "tagline": "Trustworthy mission execution at the edge",
+  "tagline": "Implementation and experimentation for accountable collaboration",
   "source": "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/README.md",
   "sources": [
     [
@@ -38,92 +38,92 @@
   ],
   "deck": [
     [
-      "Trust is a mission quality",
-      "Security controls must account for operational consequence",
+      "V2: from design to evidence",
+      "An implementation and test environment, not a proven product",
       [
         [
-          "Security and safety",
-          "Protect the mission and affected people."
+          "CI research",
+          "Questions, hypotheses and strong comparators."
         ],
         [
-          "Availability and reliability",
-          "Keep essential local functions operating when dependencies fail."
+          "Platform",
+          "Bounded episodes, continuity, authority and outcome checks."
         ],
         [
-          "Evidence",
-          "Verify actual outcomes and recoverability."
+          "Framework",
+          "Owns semantics; generic findings return through admission."
         ]
       ]
     ],
     [
-      "The headend requests",
-      "The edge decides and executes",
+      "Bounded collaboration",
+      "Roles, mandates and recovery must be observable",
       [
         [
-          "External control plane",
-          "Creates authorised, signed Action Requests."
+          "Allocation",
+          "Task-specific competence, available tools and human choice."
         ],
         [
-          "Edge authority",
-          "Pulls requests, validates identity, scope and local state."
+          "Authority",
+          "Explicit scope, expiry, revocation and action binding."
         ],
         [
-          "Local mission",
-          "Allowed actions through bounded device adapters."
+          "Continuity",
+          "Preserve evidence, remaining work and human repair burden."
         ]
       ]
     ],
     [
-      "Controlled two-way operation",
-      "Keep meaning separate from remote command access",
+      "Edge authority remains local",
+      "The headend requests; the edge decides and executes",
       [
-        [
-          "Outward",
-          "Telemetry, events and evidence under edge policy."
-        ],
         [
           "Inward",
-          "Signed requests and artefacts retrieved by the edge."
+          "Signed Action Requests retrieved and checked locally."
         ],
         [
-          "Disconnected",
-          "Continue permitted local operation; no new remote requests."
+          "Local",
+          "Policy, current state, device adapters and execution authority."
+        ],
+        [
+          "Outward",
+          "Observed outcomes, events and evidence under edge policy."
         ]
       ]
     ],
     [
-      "Modularity without bypass",
-      "Device adapters sit below the trust boundary",
+      "Study B: comparative delegation",
+      "Equal entitlement and accounting in every comparator",
       [
         [
-          "Adapters",
-          "Declare bounded capabilities for each device family."
+          "Contract",
+          "Cumulative limits, replay, expiry, revocation and recovery."
         ],
         [
-          "Updates",
-          "Validate artifact, target, preconditions and compatibility."
+          "Measure",
+          "Violations, valid completion, false refusals and cost."
         ],
         [
-          "Verification",
-          "Observe outcome, retain evidence and recover where supported."
+          "Boundary",
+          "Local synthetic fixtures do not prove distributed correctness."
         ]
       ]
     ],
     [
-      "A reference environment, not a proven product",
-      "Foundation 0.2 remains a draft",
+      "Study D: independent outcome feedback",
+      "RC1 validation gates remain open",
       [
         [
-          "Reference missions",
-          "Test explicit claims and failure behaviour."
+          "Challenge",
+          "Detect false success and recognise genuine recovery."
         ],
         [
-          "CI V2 RC1",
-          "Compare mature alternatives and total burden."
+          "Compare",
+          "Established monitoring and runbooks; equal observation budget."
         ],
         [
           "Gate",
-          "No distributed, operational or safety claim follows from local fixtures."
+          "Sealed tests first; no production assurance or new permissions."
         ]
       ]
     ]

@@ -1,5 +1,11 @@
 # Mission Platform
 
+> **V2 RC1 — current public reading edition (research candidate)**
+>
+> [V2 website](https://froekjaer.github.io/Mission-Platform/) · [Executive summary](publication/rc1/executive-summary.md) · [Book](publication/rc1/book.md) · [PowerPoint](publication/rc1/presentation.pptx)
+>
+> The V2 candidate is the primary public presentation. The Foundation material below remains the existing authoritative baseline; RC1 does not itself adopt new canonical semantics or establish empirical or operational validation.
+
 Mission Platform is an open, modular, AI-native and human-governed reference implementation of the Mission Framework.
 
 It is documentation-first, technology-independent and designed to maintain an explicit connection between real-world purpose, architecture, implementation, operations and evidence.

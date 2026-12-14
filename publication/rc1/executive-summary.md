@@ -1,26 +1,26 @@
-# Executive summary
+# Mission Platform V2 — Executive summary
 
-**Foundation 0.2 draft / V2 RC1 research direction**
+**V2 RC1 — research candidate**
 
-An open, modular reference implementation of Mission Framework. Maintain a bidirectional connection between real-world purpose, architecture, operations and evidence while preserving local execution authority.
+V2 makes Mission Platform the candidate implementation and test environment for grounded human–AI collaboration. It combines bounded work mandates, evidence continuity, independent verification and mature local execution controls — tested against ordinary alternatives, not presumed superior.
 
-## What matters
+## What V2 proposes
 
-### Trust by design
+### Bounded collaboration
 
-Security, safety, availability, reliability and recoverability must be assessed together in the mission context.
+Test explicit roles, scopes, permissions, handover, revocation and shared evidence using the existing mission meta-model.
 
-### The headend requests
+### Local execution authority
 
-The edge retrieves signed Action Requests, applies local policy and decides whether to execute. No transparent remote command path.
+The edge retains policy enforcement and local decision authority; signed requests do not grant automatic execution.
 
-### Evidence and modularity
+### Comparative verification
 
-Adapters support device-specific capabilities beneath the edge boundary. Observed outcomes and recovery determine whether a mission is functioning.
+Test genuine completion and false success, equal cumulative constraints, recovery and total human work against mature conventional implementations.
 
-## Decision and limits
+## Status and decision
 
-Documentation-first reference implementation. The V2 programme is a research and project-alignment candidate. Further independent review and comparative evaluation are required before normative adoption, operational assurance or efficacy claims. Public editorial summary; canonical sources remain authoritative.
+RC1 • Candidate implementation direction. Foundation 0.2 draft retained; no production assurance. Independent review and comparative evaluation are required before normative adoption, operational assurance or efficacy claims.
 
 ## Sources
 
