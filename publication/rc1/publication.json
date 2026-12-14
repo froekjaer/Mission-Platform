@@ -1,0 +1,83 @@
+{
+  "title": "Mission Platform",
+  "role": "03 / Implementation and test environment",
+  "color": "#107E72",
+  "accent": "#58E0CC",
+  "tagline": "Trustworthy mission execution at the edge",
+  "status": "Foundation 0.2 draft / V2 RC1 research direction",
+  "foundation": "Documentation-first reference implementation",
+  "lead": "An open, modular reference implementation of Mission Framework. Maintain a bidirectional connection between real-world purpose, architecture, operations and evidence while preserving local execution authority.",
+  "points": [
+    [
+      "Trust by design",
+      "Security, safety, availability, reliability and recoverability must be assessed together in the mission context."
+    ],
+    [
+      "The headend requests",
+      "The edge retrieves signed Action Requests, applies local policy and decides whether to execute. No transparent remote command path."
+    ],
+    [
+      "Evidence and modularity",
+      "Adapters support device-specific capabilities beneath the edge boundary. Observed outcomes and recovery determine whether a mission is functioning."
+    ]
+  ],
+  "sources": [
+    [
+      "Platform baseline",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/README.md"
+    ],
+    [
+      "Mission Book",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/book/mission-book.md"
+    ],
+    [
+      "Trust, Edge and Device Adapter Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/trust-edge-device-model.md"
+    ],
+    [
+      "Mission Reference Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/mission-reference-model.md"
+    ],
+    [
+      "Mission Meta Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/mission-meta-model.md"
+    ],
+    [
+      "Architecture tests",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/architecture-tests.md"
+    ],
+    [
+      "Reality Principle",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/principles/reality-principle.md"
+    ]
+  ],
+  "repository": "froekjaer/Mission-Platform",
+  "source_commit": "782ef287ef3ae4767503a50c1085f823ec4707d4",
+  "peers": [
+    [
+      "Collaborative Intelligence",
+      "https://froekjaer.github.io/collaborative-intelligence/",
+      "Research programme: questions, tests and evidence"
+    ],
+    [
+      "Mission Framework",
+      "https://froekjaer.github.io/mission-framework/",
+      "Semantic and governance foundation"
+    ],
+    [
+      "Mission Platform",
+      "https://froekjaer.github.io/Mission-Platform/",
+      "Implementation and experimental environment"
+    ]
+  ],
+  "pipeline_base": "fa07f26b9796a49aa8487881a8411e521fe9f3a2",
+  "edition": "2026-12-14",
+  "language": "en",
+  "source_files": [
+    "book.md",
+    "executive-summary.md",
+    "slides.json",
+    "presentation.pptx",
+    "presentation.pdf"
+  ]
+}

@@ -1,37 +1,47 @@
-name: Deploy to GitHub Pages
-
+name: Programme Publication Hub
 on:
+  workflow_dispatch:
   push:
     branches: [main]
-  workflow_dispatch:
-
 permissions:
   contents: read
   pages: write
   id-token: write
-
 concurrency:
   group: pages
-  cancel-in-progress: false
-
+  cancel-in-progress: true
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install publication renderers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pandoc
+          python -m pip install --disable-pip-version-check weasyprint
+      - uses: actions/checkout@v4
+        with:
+          repository: froekjaer/-Publication-Pipeline
+          ref: 363a7e7ce621dd1777e2736d5f6a9c15f598c6bf
+          path: .publication-pipeline
+      - name: Build public RC1 reading edition
+        run: |
+          python .publication-pipeline/programme-hub/build.py --project . --output dist/site --source-commit "$GITHUB_SHA" --pipeline-commit 363a7e7ce621dd1777e2736d5f6a9c15f598c6bf
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/site
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    needs: build
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-
-      - name: Deploy to GitHub Pages
+      - name: Deploy Publication Hub
         id: deployment
         uses: actions/deploy-pages@v4

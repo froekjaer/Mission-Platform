@@ -1,0 +1,131 @@
+{
+  "title": "Mission Platform",
+  "role": "03 / Implementation and test environment",
+  "status": "Foundation 0.2 draft / V2 RC1 research direction",
+  "color": "#107E72",
+  "accent": "#58E0CC",
+  "tagline": "Trustworthy mission execution at the edge",
+  "source": "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/README.md",
+  "sources": [
+    [
+      "Platform baseline",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/README.md"
+    ],
+    [
+      "Mission Book",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/book/mission-book.md"
+    ],
+    [
+      "Trust, Edge and Device Adapter Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/trust-edge-device-model.md"
+    ],
+    [
+      "Mission Reference Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/mission-reference-model.md"
+    ],
+    [
+      "Mission Meta Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/mission-meta-model.md"
+    ],
+    [
+      "Architecture tests",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/architecture-tests.md"
+    ],
+    [
+      "Reality Principle",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/principles/reality-principle.md"
+    ]
+  ],
+  "deck": [
+    [
+      "Trust is a mission quality",
+      "Security controls must account for operational consequence",
+      [
+        [
+          "Security and safety",
+          "Protect the mission and affected people."
+        ],
+        [
+          "Availability and reliability",
+          "Keep essential local functions operating when dependencies fail."
+        ],
+        [
+          "Evidence",
+          "Verify actual outcomes and recoverability."
+        ]
+      ]
+    ],
+    [
+      "The headend requests",
+      "The edge decides and executes",
+      [
+        [
+          "External control plane",
+          "Creates authorised, signed Action Requests."
+        ],
+        [
+          "Edge authority",
+          "Pulls requests, validates identity, scope and local state."
+        ],
+        [
+          "Local mission",
+          "Allowed actions through bounded device adapters."
+        ]
+      ]
+    ],
+    [
+      "Controlled two-way operation",
+      "Keep meaning separate from remote command access",
+      [
+        [
+          "Outward",
+          "Telemetry, events and evidence under edge policy."
+        ],
+        [
+          "Inward",
+          "Signed requests and artefacts retrieved by the edge."
+        ],
+        [
+          "Disconnected",
+          "Continue permitted local operation; no new remote requests."
+        ]
+      ]
+    ],
+    [
+      "Modularity without bypass",
+      "Device adapters sit below the trust boundary",
+      [
+        [
+          "Adapters",
+          "Declare bounded capabilities for each device family."
+        ],
+        [
+          "Updates",
+          "Validate artifact, target, preconditions and compatibility."
+        ],
+        [
+          "Verification",
+          "Observe outcome, retain evidence and recover where supported."
+        ]
+      ]
+    ],
+    [
+      "A reference environment, not a proven product",
+      "Foundation 0.2 remains a draft",
+      [
+        [
+          "Reference missions",
+          "Test explicit claims and failure behaviour."
+        ],
+        [
+          "CI V2 RC1",
+          "Compare mature alternatives and total burden."
+        ],
+        [
+          "Gate",
+          "No distributed, operational or safety claim follows from local fixtures."
+        ]
+      ]
+    ]
+  ]
+}
