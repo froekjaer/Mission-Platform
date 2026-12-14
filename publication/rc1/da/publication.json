@@ -1,0 +1,132 @@
+{
+  "title": "Mission Platform V2",
+  "role": "03 / Implementerings- og testmiljø",
+  "color": "#107E72",
+  "accent": "#58E0CC",
+  "tagline": "Ansvarlig samarbejdsarkitektur",
+  "status": "V2 RC1 – forskningskandidat",
+  "foundation": "Foundation 0.2 er et arkitekturudkast; ingen produktionsgaranti.",
+  "lead": "V2 undersøger, hvordan teknologi kan støtte menneskers valg, sikker genoprettelig kontekst og afgrænset udførelse med uafhængig evidens.",
+  "points": [
+    [
+      "Kapacitetstilpasset samarbejde",
+      "Valgfrie arbejdsbidrag, overdragelse, tilgængelighed og kontrol."
+    ],
+    [
+      "Lokal autoritet",
+      "Edge vurderer signerede anmodninger mod lokal policy og tilstand."
+    ],
+    [
+      "Sammenligning",
+      "Modne kontroller, genopretning, faktiske resultater og menneskelig byrde."
+    ]
+  ],
+  "sources": [
+    [
+      "Platform baseline",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/README.md"
+    ],
+    [
+      "Mission Book",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/book/mission-book.md"
+    ],
+    [
+      "Trust, Edge and Device Adapter Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/trust-edge-device-model.md"
+    ],
+    [
+      "Mission Reference Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/mission-reference-model.md"
+    ],
+    [
+      "Mission Meta Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/mission-meta-model.md"
+    ],
+    [
+      "Architecture tests",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/architecture-tests.md"
+    ],
+    [
+      "Reality Principle",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/principles/reality-principle.md"
+    ],
+    [
+      "Capacity-adapted participation — research proposal",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/CAPACITY_ADAPTED_PARTICIPATION_01.md"
+    ],
+    [
+      "Neuroinclusion and youth capabilities — research proposal",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/NEUROINCLUSION_YOUTH_CAPABILITIES_01.md"
+    ],
+    [
+      "VIVE: Handicap og beskæftigelse 2025 (1. december 2026)",
+      "https://www.vive.dk/da/udgivelser/handicap-og-beskaeftigelse-2025-qz552dnz/"
+    ],
+    [
+      "Borger.dk: Hvem kan få fleksjob?",
+      "https://www.borger.dk/arbejde-dagpenge-ferie/Fleksjob-loentilskud-for-foertidspensionister-revalidering/hvem-kan-faa-fleksjob"
+    ],
+    [
+      "Borger.dk: Sygedagpenge, hvis du er lønmodtager",
+      "https://www.borger.dk/arbejde-dagpenge-ferie/Dagpenge-kontanthjaelp-og-sygedagpenge/sygedagpenge/sygedagpenge-hvis-du-er-loenmodtager"
+    ],
+    [
+      "STAR: Handicapkompenserende ordninger",
+      "https://star.dk/da/indsatser/handicapomraadet/handicapkompenserende-ordninger"
+    ],
+    [
+      "Børne- og Undervisningsministeriet: Introduktion til AMU og individuel kompetencevurdering",
+      "https://uvm.dk/uddannelse-til-voksne/arbejdsmarkedsuddannelser/hvad-og-hvor/introduktion-til-amu/"
+    ]
+  ],
+  "repository": "froekjaer/Mission-Platform",
+  "source_commit": "782ef287ef3ae4767503a50c1085f823ec4707d4",
+  "peers": [
+    [
+      "Collaborative Intelligence V2",
+      "https://froekjaer.github.io/collaborative-intelligence/da/",
+      "Forskningsprogram: spørgsmål, test og evidens"
+    ],
+    [
+      "Mission Framework V2",
+      "https://froekjaer.github.io/mission-framework/da/",
+      "Semantisk og governance-mæssigt fundament"
+    ],
+    [
+      "Mission Platform V2",
+      "https://froekjaer.github.io/Mission-Platform/da/",
+      "Implementerings- og testmiljø"
+    ]
+  ],
+  "pipeline_base": "fa07f26b9796a49aa8487881a8411e521fe9f3a2",
+  "edition": "2026-12-14",
+  "language": "da",
+  "source_files": [
+    "book.md",
+    "executive-summary.md",
+    "slides.json",
+    "presentation.pptx",
+    "presentation.pdf"
+  ],
+  "feature": {
+    "title": "AI til deltagelse og udfoldelse på egne præmisser",
+    "lead": "Mange mennesker kan ikke arbejde på fuld tid på grund af fysiske eller psykiske udfordringer, midlertidigt eller varigt. De kan samtidig have erfaringer, kompetencer, interesser og ambitioner, der fortjener plads. V2 undersøger, om AI og fleksible omgivelser kan åbne nye, selvvalgte muligheder – uden at presse mennesker til at bidrage mere, end de ønsker og kan.",
+    "examples": [
+      [
+        "Arbejde på egne vilkår",
+        "Tilpas opgaver, tid, tempo og overdragelse. Undersøg ordinær deltid, fastholdelse og andre relevante danske ordninger sammen med den enkelte."
+      ],
+      [
+        "Kompetencer og udvikling",
+        "Gør læring, faglig sparring, kreativitet og dokumentation tilgængelig; byg videre på personens erfaring og eksisterende danske uddannelsesmuligheder."
+      ],
+      [
+        "Frihed og livskvalitet",
+        "Brug AI til at mindske koordinering og administration, når det hjælper. Den enkelte afgør, om frigjort overskud bruges til arbejde, familie, interesser eller hvile."
+      ]
+    ],
+    "commitment": "Menneskets værdi og rettigheder er uafhængige af produktivitet. Deltagelse, AI og støtte skal være frivilligt, tilgængeligt og muligt at fravælge.",
+    "evidence": "Forskningskandidat: anvendelserne er hypoteser, ikke dokumenteret effekt eller en ny dansk beskæftigelsesordning. Individuelle forhold og gældende regler skal afklares med relevante fagpersoner og myndigheder.",
+    "anchor": "2-ai-til-deltagelse-og-udfoldelse-på-egne-præmisser"
+  }
+}

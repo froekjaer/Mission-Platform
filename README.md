@@ -2,6 +2,10 @@
 
 > **V2 RC1 — current public reading edition (research candidate)**
 >
+> **[Dansk V2-udgave](https://froekjaer.github.io/Mission-Platform/da/)** · [Dansk resumé](publication/rc1/da/executive-summary.md) · [Dansk bog](publication/rc1/da/book.md) · [Dansk PowerPoint](publication/rc1/da/presentation.pptx)
+>
+> Dansk kontekst: deltagelse, læring og udfoldelse på egne præmisser, også ved midlertidige eller varige fysiske eller psykiske begrænsninger.
+>
 > [V2 website](https://froekjaer.github.io/Mission-Platform/) · [Executive summary](publication/rc1/executive-summary.md) · [Book](publication/rc1/book.md) · [PowerPoint](publication/rc1/presentation.pptx)
 >
 > [AI for human opportunity: participation on your own terms](https://froekjaer.github.io/Mission-Platform/book/#ai-for-human-opportunity-participation-on-your-own-terms) — work, learning, creative expression and personal agency.

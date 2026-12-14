@@ -1,0 +1,196 @@
+{
+  "title": "Mission Platform V2",
+  "role": "03 / Implementerings- og testmiljø",
+  "status": "V2 RC1 – forskningskandidat",
+  "color": "#107E72",
+  "accent": "#58E0CC",
+  "tagline": "Ansvarlig samarbejdsarkitektur",
+  "source": "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/README.md",
+  "sources": [
+    [
+      "Platform baseline",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/README.md"
+    ],
+    [
+      "Mission Book",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/book/mission-book.md"
+    ],
+    [
+      "Trust, Edge and Device Adapter Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/trust-edge-device-model.md"
+    ],
+    [
+      "Mission Reference Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/mission-reference-model.md"
+    ],
+    [
+      "Mission Meta Model",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/mission-meta-model.md"
+    ],
+    [
+      "Architecture tests",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/architecture-tests.md"
+    ],
+    [
+      "Reality Principle",
+      "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/principles/reality-principle.md"
+    ],
+    [
+      "Capacity-adapted participation — research proposal",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/CAPACITY_ADAPTED_PARTICIPATION_01.md"
+    ],
+    [
+      "Neuroinclusion and youth capabilities — research proposal",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/NEUROINCLUSION_YOUTH_CAPABILITIES_01.md"
+    ],
+    [
+      "VIVE: Handicap og beskæftigelse 2025 (1. december 2026)",
+      "https://www.vive.dk/da/udgivelser/handicap-og-beskaeftigelse-2025-qz552dnz/"
+    ],
+    [
+      "Borger.dk: Hvem kan få fleksjob?",
+      "https://www.borger.dk/arbejde-dagpenge-ferie/Fleksjob-loentilskud-for-foertidspensionister-revalidering/hvem-kan-faa-fleksjob"
+    ],
+    [
+      "Borger.dk: Sygedagpenge, hvis du er lønmodtager",
+      "https://www.borger.dk/arbejde-dagpenge-ferie/Dagpenge-kontanthjaelp-og-sygedagpenge/sygedagpenge/sygedagpenge-hvis-du-er-loenmodtager"
+    ],
+    [
+      "STAR: Handicapkompenserende ordninger",
+      "https://star.dk/da/indsatser/handicapomraadet/handicapkompenserende-ordninger"
+    ],
+    [
+      "Børne- og Undervisningsministeriet: Introduktion til AMU og individuel kompetencevurdering",
+      "https://uvm.dk/uddannelse-til-voksne/arbejdsmarkedsuddannelser/hvad-og-hvor/introduktion-til-amu/"
+    ]
+  ],
+  "deck": [
+    [
+      "V2: fra design til evidens",
+      "Et testmiljø, ikke en valideret platform",
+      [
+        [
+          "CI",
+          "Hypoteser og stærke alternativer."
+        ],
+        [
+          "Platform",
+          "Episodetilstand, mandat, kontinuitet og udfaldskontrol."
+        ],
+        [
+          "Framework",
+          "Normativ autoritet, generiske Findings."
+        ]
+      ]
+    ],
+    [
+      "Danske muligheder",
+      "Teknologien skal kunne tilpasses mennesket",
+      [
+        [
+          "Deltagelse",
+          "Frivillige pausable opgaver og asynkron overdragelse."
+        ],
+        [
+          "Tilgængelighed",
+          "Valgt støtte til kommunikation, læring og kreativitet."
+        ],
+        [
+          "Grænse",
+          "Ingen helbreds-, arbejdsevne- eller ydelsesprofilering."
+        ]
+      ]
+    ],
+    [
+      "Danmark: muligheder og rammer",
+      "Kilder: VIVE 2025, borger.dk, STAR og Undervisningsministeriet",
+      [
+        [
+          "Beskæftigelsesgab",
+          "57 % med handicap mod 85 % uden i 2025 (VIVE); ikke AI-effekt."
+        ],
+        [
+          "Eksisterende tilbud",
+          "Deltid, fleksjob, hjælpemidler, personlig assistance og AMU."
+        ],
+        [
+          "Individuel afklaring",
+          "Midlertidige og varige forhold adskilles; ingen automatisk visitation."
+        ]
+      ]
+    ],
+    [
+      "Afgrænset samarbejde",
+      "Adskil roller, mandat og arbejde",
+      [
+        [
+          "Fordeling",
+          "Kompetence, værktøjer og personens valg."
+        ],
+        [
+          "Autoritet",
+          "Scope, udløb, tilbagekaldelse og handlingsbinding."
+        ],
+        [
+          "Kontinuitet",
+          "Bevar evidens, restarbejde og reparationsbyrde."
+        ]
+      ]
+    ],
+    [
+      "Edge beslutter og udfører",
+      "Headend anmoder – lokal myndighed består",
+      [
+        [
+          "Indad",
+          "Signerede Action Requests hentes og kontrolleres lokalt."
+        ],
+        [
+          "Lokalt",
+          "Policy, aktuel tilstand og afgrænsede adaptere."
+        ],
+        [
+          "Udad",
+          "Observerede resultater, hændelser og evidens."
+        ]
+      ]
+    ],
+    [
+      "Studie B: delegation",
+      "Samme adgang og regnskab i alle alternativer",
+      [
+        [
+          "Kontrakt",
+          "Kumulative grænser, replay, tid og genopretning."
+        ],
+        [
+          "Mål",
+          "Brud, legitim fuldførelse, falske afvisninger og omkostning."
+        ],
+        [
+          "Grænse",
+          "Lokale fixtures beviser ikke distribueret korrekthed."
+        ]
+      ]
+    ],
+    [
+      "Studie D: virkeligheden",
+      "Uafhængig verifikation af resultater",
+      [
+        [
+          "Test",
+          "Opdag falsk succes og anerkend reel gendannelse."
+        ],
+        [
+          "Alternativ",
+          "Moden overvågning og runbook med samme information."
+        ],
+        [
+          "Status",
+          "Afgrænset test før drift, ingen ny autorisation."
+        ]
+      ]
+    ]
+  ],
+  "language": "da"
+}
