@@ -24,6 +24,15 @@ The CI fixture tests are local synthetic checks, not demonstrated Platform integ
 
 The remainder explains the existing reference design that V2 builds upon.
 
+## AI for human opportunity: participation on your own terms
+
+Mission Platform's V2 candidate must be able to support optional, individual-controlled and accessible participation, not just agent execution. A person unable to meet a conventional schedule may wish to contribute specialist knowledge, learn, create, engage socially or pursue paid employment. The environment and tasks should adapt to the person.
+
+Candidate implementation patterns are bounded, pausable work items; explicit status and ownership; asynchronous handovers with recoverable context; accessible voice/text and language options; a participant-controlled schedule and notification preferences; a human route to correct, refuse or stop. Background automation must not silently expand workload, authority or disclosure. Use least privilege and consent-based minimisation; store support preferences rather than diagnoses by default. No medical inference, employment suitability scoring, surveillance or benefits/work-capacity profiling.
+
+Test the workflow with participant-defined goals and accessible existing alternatives. Measure actual opportunity, fatigue, recovery, usable time, human repair and burden transferred to others; distinguish paid employment from learning, voluntary contribution and personal life. Study C requires independent ethics and affected-party co-design. Prototype contracts do not demonstrate inclusion or employment efficacy; no live intervention is authorised.
+
+
 # 2. From philosophy to implementation
 
 A mission is defined by the purpose and real-world change it serves, not by its software. Platform design connects purpose, objectives, capabilities, architecture, implementation, operations and evidence. The Mission Book, principles, reference and meta-models, decisions and architecture tests describe the design intent. A reference implementation may challenge the semantic framework but cannot silently change it.
@@ -97,3 +106,8 @@ Start with the Mission Book and architecture overview. Read the Trust, Edge and 
 - [Architecture tests](https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/architecture/architecture-tests.md)
 
 Public editorial interpretation. Canonical architectural material remains in its originating repository.
+
+## Further reading: human opportunity research tracks
+
+- [Capacity-adapted participation — research proposal](https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/CAPACITY_ADAPTED_PARTICIPATION_01.md)
+- [Neuroinclusion and youth capabilities — research proposal](https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/NEUROINCLUSION_YOUTH_CAPABILITIES_01.md)

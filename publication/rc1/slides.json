@@ -34,6 +34,14 @@
     [
       "Reality Principle",
       "https://github.com/froekjaer/Mission-Platform/blob/782ef287ef3ae4767503a50c1085f823ec4707d4/docs/principles/reality-principle.md"
+    ],
+    [
+      "Capacity-adapted participation — research proposal",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/CAPACITY_ADAPTED_PARTICIPATION_01.md"
+    ],
+    [
+      "Neuroinclusion and youth capabilities — research proposal",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/NEUROINCLUSION_YOUTH_CAPABILITIES_01.md"
     ]
   ],
   "deck": [
@@ -52,6 +60,24 @@
         [
           "Framework",
           "Owns semantics; generic findings return through admission."
+        ]
+      ]
+    ],
+    [
+      "AI for human opportunity",
+      "Support participation, work and personal growth on the person’s terms",
+      [
+        [
+          "Work that fits",
+          "Flexible pacing, accessible tasks and asynchronous handovers."
+        ],
+        [
+          "Learning and expression",
+          "Optional coaching, communication support and creative tools."
+        ],
+        [
+          "Freedom and dignity",
+          "The person chooses goals, assistance, refusal, recovery and rest."
         ]
       ]
     ],

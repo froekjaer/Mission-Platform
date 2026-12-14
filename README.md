@@ -4,6 +4,8 @@
 >
 > [V2 website](https://froekjaer.github.io/Mission-Platform/) · [Executive summary](publication/rc1/executive-summary.md) · [Book](publication/rc1/book.md) · [PowerPoint](publication/rc1/presentation.pptx)
 >
+> [AI for human opportunity: participation on your own terms](https://froekjaer.github.io/Mission-Platform/book/#ai-for-human-opportunity-participation-on-your-own-terms) — work, learning, creative expression and personal agency.
+>
 > The V2 candidate is the primary public presentation. The Foundation material below remains the existing authoritative baseline; RC1 does not itself adopt new canonical semantics or establish empirical or operational validation.
 
 Mission Platform is an open, modular, AI-native and human-governed reference implementation of the Mission Framework.
